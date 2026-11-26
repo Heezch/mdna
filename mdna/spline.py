@@ -1,6 +1,5 @@
 import numpy as np
 from scipy.interpolate import splprep, splev
-from scipy.integrate import cumulative_trapezoid
 import matplotlib.pyplot as plt
 from .utils import RigidBody 
 
@@ -248,8 +247,7 @@ class SplineFrames:
         """
         if self.verbose:
             print("Evaluating spline")
-        dt = 1 / self.n
-        self.v = np.arange(0, 1 + dt, dt)
+        self.v = np.linspace(0, 1, self.n + 1)  # arange(0, 1 + dt, dt) can overshoot 1 (to 1.001 for n = 999)
         self.curve = np.array(splev(self.v, self.tck)).T
         self.der1 = np.array(splev(self.v, self.tck, der=1)).T
         if self.verbose:
@@ -258,7 +256,9 @@ class SplineFrames:
         arc_diffs = np.diff(self.curve, axis=0)
         
         arc = np.sqrt((arc_diffs**2).sum(axis=1))
-        self.arc_length = np.hstack([0, cumulative_trapezoid(arc)])
+        # running sum of the segment lengths, one value per v; integrating them as samples (cumulative_trapezoid)
+        # missed the last segment, and the last base-pair step took up the missing length
+        self.arc_length = np.hstack([0, np.cumsum(arc)])
         return self
 
     def distribute_points(self) -> 'SplineFrames':
