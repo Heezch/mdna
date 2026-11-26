@@ -18,6 +18,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 - NumPy 2 support (`np.NaN` in `GrooveAnalysis`).
 - A debug print in `Mutate`.
 - Simple equilibration (`minimize(simple=True)`) now returns its energy trace as `minimizer.out["energies"]` (cycle, energy), like full equilibration; it was collected but dropped.
+- The last base-pair step of a spline (for a circle, the step that closes it) was too long, 3.4 × (1 + n/999) A, so 6.8 A at 1000 bp: the arc length missed the spline's last segment. Every step is now 3.4 A. A spline built without `n_bp` can come out one base pair longer, because its length is now measured in full.
 
 ## [0.1.1] - 2026-02-28
 
