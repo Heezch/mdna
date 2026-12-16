@@ -1,0 +1,5300 @@
+{
+  "seed": 20261128,
+  "source_sha256": "358d5c51624024ececef6e6fba39fd117a40e973c1a3666497253c0aa19625e6",
+  "source_report": "open_path_resampling_adjacent_20261128_round10.json",
+  "target_frames": [
+    30,
+    29
+  ],
+  "fixed_frame_centers": true,
+  "baseline_target": {
+    "chain_index": 1,
+    "left_residue_index": 65,
+    "right_residue_index": 66,
+    "bond_present": true,
+    "left_residue_name": "DC",
+    "right_residue_name": "DG",
+    "o3p_A": 2.8525515452995878,
+    "c3_o3_p_deg": 80.18977892286262,
+    "o3_p_o5_deg": 84.00699059054732,
+    "p_o5_c5_deg": 120.22635531245488,
+    "c4_c3_o3_p_deg": 21.61961503296049,
+    "c3_o3_p_o5_deg": 103.44438666138194,
+    "o3_p_o5_c5_deg": 164.94055774660168,
+    "p_o5_c5_c4_deg": -179.90591372570867
+  },
+  "baseline_short_heavy_contacts": 231,
+  "baseline_triage": {
+    "status": "failed",
+    "failures": [
+      "out_of_screen_link_length",
+      "short_heavy_atom_contacts"
+    ],
+    "o3p_screen_A": [
+      1.3,
+      2.0
+    ],
+    "per_chain": [
+      {
+        "chain_index": 0,
+        "expected_links": 47,
+        "missing_links": 0,
+        "unmeasured_links": 0,
+        "short_links": 15,
+        "long_links": 18,
+        "min_o3p_A": 0.3210145026639666,
+        "max_o3p_A": 9.042103860203808
+      },
+      {
+        "chain_index": 1,
+        "expected_links": 47,
+        "missing_links": 0,
+        "unmeasured_links": 0,
+        "short_links": 18,
+        "long_links": 18,
+        "min_o3p_A": 0.5447589477406755,
+        "max_o3p_A": 10.35124325672834
+      }
+    ]
+  },
+  "trials": [
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        -15,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 1.3547648120292008,
+        "c3_o3_p_deg": 98.94373207849486,
+        "o3_p_o5_deg": 128.84149867607493,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 51.289424690278835,
+        "c3_o3_p_o5_deg": 92.59398026799289,
+        "o3_p_o5_c5_deg": 175.4692700353005,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 226,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 17,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        0,
+        -15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 4.910773602264887,
+        "c3_o3_p_deg": 62.27591905734978,
+        "o3_p_o5_deg": 73.5857133800918,
+        "p_o5_c5_deg": 120.22642221748247,
+        "c4_c3_o3_p_deg": 22.912244034211607,
+        "c3_o3_p_o5_deg": 108.26528058976638,
+        "o3_p_o5_c5_deg": 159.58924038805162,
+        "p_o5_c5_c4_deg": -179.90589281694923
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 3.389688596258795,
+          "excess_A": 1.3896885962587948
+        }
+      ],
+      "short_heavy_contacts": 229,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 6.83027818715376
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        -15,
+        -15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.1311087284315366,
+        "c3_o3_p_deg": 61.801460613447176,
+        "o3_p_o5_deg": 88.90810537061627,
+        "p_o5_c5_deg": 120.22642221748247,
+        "c4_c3_o3_p_deg": 25.70328396838865,
+        "c3_o3_p_o5_deg": 108.25082319915423,
+        "o3_p_o5_c5_deg": 150.98585949829433,
+        "p_o5_c5_c4_deg": -179.90589281694923
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 1.2567903606500226,
+          "excess_A": 0.04320963934997746
+        }
+      ],
+      "short_heavy_contacts": 215,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 6.83027818715376
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        -15,
+        15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.2756461397150685,
+        "c3_o3_p_deg": 131.9307927641828,
+        "o3_p_o5_deg": 127.39208003530578,
+        "p_o5_c5_deg": 120.22637010618422,
+        "c4_c3_o3_p_deg": 131.47204560721366,
+        "c3_o3_p_o5_deg": -45.81561987088681,
+        "o3_p_o5_c5_deg": -78.3641774465303,
+        "p_o5_c5_c4_deg": -179.90606579644017
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 3.2374854724163757,
+          "excess_A": 1.2374854724163757
+        }
+      ],
+      "short_heavy_contacts": 238,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 11.109546666982236
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        -10,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 1.7434451536579447,
+        "c3_o3_p_deg": 89.91778227039023,
+        "o3_p_o5_deg": 107.16317663641361,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 34.58403347239025,
+        "c3_o3_p_o5_deg": 100.20866583351616,
+        "o3_p_o5_c5_deg": 168.27753429460373,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 0.8501471902478684,
+          "excess_A": 0.4498528097521316
+        }
+      ],
+      "short_heavy_contacts": 222,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 17,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        0,
+        -10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 4.211299561919243,
+        "c3_o3_p_deg": 66.82376666753369,
+        "o3_p_o5_deg": 76.32533012966967,
+        "p_o5_c5_deg": 120.22641511532264,
+        "c4_c3_o3_p_deg": 21.831965956178262,
+        "c3_o3_p_o5_deg": 106.49290564762347,
+        "o3_p_o5_c5_deg": 160.03727012528586,
+        "p_o5_c5_c4_deg": -179.90587481079012
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 2.7214155960735886,
+          "excess_A": 0.7214155960735886
+        }
+      ],
+      "short_heavy_contacts": 229,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 7.580751542447009
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        -10,
+        -10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.0074384139470487,
+        "c3_o3_p_deg": 68.02261360298006,
+        "o3_p_o5_deg": 88.06315841813667,
+        "p_o5_c5_deg": 120.22641511532264,
+        "c4_c3_o3_p_deg": 24.745095502705738,
+        "c3_o3_p_o5_deg": 106.13314076678944,
+        "o3_p_o5_c5_deg": 155.7604135372341,
+        "p_o5_c5_c4_deg": -179.90587481079012
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 1.2876398609402222,
+          "excess_A": 0.012360139059777842
+        }
+      ],
+      "short_heavy_contacts": 215,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 7.580751542447009
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        -10,
+        10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 1.3798613517420713,
+        "c3_o3_p_deg": 134.11820234302778,
+        "o3_p_o5_deg": 134.88202310879853,
+        "p_o5_c5_deg": 120.22636723157284,
+        "c4_c3_o3_p_deg": 79.37650874684094,
+        "c3_o3_p_o5_deg": 34.71931972264047,
+        "o3_p_o5_c5_deg": -129.7119174595135,
+        "p_o5_c5_c4_deg": -179.90587965248406
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 230,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 10.439073409400475
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 17,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        -5,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.268369648033103,
+        "c3_o3_p_deg": 84.04564792722186,
+        "o3_p_o5_deg": 93.31095881002184,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 25.93468457544918,
+        "c3_o3_p_o5_deg": 102.37377558102477,
+        "o3_p_o5_c5_deg": 165.76354596851155,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 0.8834306971601307,
+          "excess_A": 0.41656930283986937
+        }
+      ],
+      "short_heavy_contacts": 226,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        0,
+        -5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.5206944902945407,
+        "c3_o3_p_deg": 72.53966140349279,
+        "o3_p_o5_deg": 79.66905774470501,
+        "p_o5_c5_deg": 120.22637324435266,
+        "c4_c3_o3_p_deg": 21.305327513318733,
+        "c3_o3_p_o5_deg": 104.94635412364977,
+        "o3_p_o5_c5_deg": 161.58159144035437,
+        "p_o5_c5_c4_deg": -179.90598743150846
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 2.0665687366389713,
+          "excess_A": 0.06656873663897134
+        }
+      ],
+      "short_heavy_contacts": 231,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 8.318648900164835
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        -5,
+        -5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.9153108751510595,
+        "c3_o3_p_deg": 74.20482578940457,
+        "o3_p_o5_deg": 86.42425520100498,
+        "p_o5_c5_deg": 120.22637324435266,
+        "c4_c3_o3_p_deg": 23.404628914719545,
+        "c3_o3_p_o5_deg": 104.47686145124287,
+        "o3_p_o5_c5_deg": 160.46244638297043,
+        "p_o5_c5_c4_deg": -179.90598743150846
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 224,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 8.318648900164835
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        -5,
+        5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 1.720976499726299,
+        "c3_o3_p_deg": 99.54387688697487,
+        "o3_p_o5_deg": 103.69740267234344,
+        "p_o5_c5_deg": 120.22637158748553,
+        "c4_c3_o3_p_deg": 31.934216168073757,
+        "c3_o3_p_o5_deg": 97.09909947408542,
+        "o3_p_o5_c5_deg": 176.90591479272416,
+        "p_o5_c5_c4_deg": -179.90581658179698
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 0.8282339089080881,
+          "excess_A": 0.4717660910919119
+        }
+      ],
+      "short_heavy_contacts": 232,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.749435082156367
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 17,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        5,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.4628729332951576,
+        "c3_o3_p_deg": 77.44475008341166,
+        "o3_p_o5_deg": 77.17333162091661,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 19.63877577298315,
+        "c3_o3_p_o5_deg": 104.41484405079126,
+        "o3_p_o5_c5_deg": 164.93423422614245,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 2.166627892163772,
+          "excess_A": 0.16662789216377183
+        }
+      ],
+      "short_heavy_contacts": 237,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        0,
+        5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.234443869248994,
+        "c3_o3_p_deg": 91.2633947285684,
+        "o3_p_o5_deg": 90.06474667120057,
+        "p_o5_c5_deg": 120.22637158748553,
+        "c4_c3_o3_p_deg": 23.40182850216497,
+        "c3_o3_p_o5_deg": 101.32649989861832,
+        "o3_p_o5_c5_deg": 171.55858056262295,
+        "p_o5_c5_c4_deg": -179.90581658179698
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 0.9661402910237532,
+          "excess_A": 0.33385970897624684
+        }
+      ],
+      "short_heavy_contacts": 237,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.749435082156367
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        5,
+        5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.816903105109899,
+        "c3_o3_p_deg": 85.81737471641395,
+        "o3_p_o5_deg": 80.86527564984831,
+        "p_o5_c5_deg": 120.22637158748553,
+        "c4_c3_o3_p_deg": 19.33098238452797,
+        "c3_o3_p_o5_deg": 103.17247645520365,
+        "o3_p_o5_c5_deg": 169.07556099838774,
+        "p_o5_c5_c4_deg": -179.90581658179698
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 242,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.749435082156367
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        5,
+        -5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 4.135281721599623,
+        "c3_o3_p_deg": 71.20203514625588,
+        "o3_p_o5_deg": 74.28165232780202,
+        "p_o5_c5_deg": 120.22637324435266,
+        "c4_c3_o3_p_deg": 20.572098889929123,
+        "c3_o3_p_o5_deg": 105.78203762265785,
+        "o3_p_o5_c5_deg": 162.82571760521046,
+        "p_o5_c5_c4_deg": -179.90598743150846
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 2.823713716196988,
+          "excess_A": 0.8237137161969881
+        }
+      ],
+      "short_heavy_contacts": 238,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 8.318648900164835
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        10,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 4.084050706527838,
+        "c3_o3_p_deg": 75.34203148400489,
+        "o3_p_o5_deg": 71.76113514279132,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 19.010518897667897,
+        "c3_o3_p_o5_deg": 105.5237661822662,
+        "o3_p_o5_c5_deg": 165.40460406630194,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 2.9190069357570074,
+          "excess_A": 0.9190069357570074
+        },
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 2.489363662718511,
+          "excess_A": 0.48936366271851117
+        }
+      ],
+      "short_heavy_contacts": 243,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        0,
+        10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 1.7280927710048515,
+        "c3_o3_p_deg": 108.3992223163387,
+        "o3_p_o5_deg": 98.90113167452984,
+        "p_o5_c5_deg": 120.22636723157284,
+        "c4_c3_o3_p_deg": 28.255018153466217,
+        "c3_o3_p_o5_deg": 96.09908706228762,
+        "o3_p_o5_c5_deg": -175.63929676055082,
+        "p_o5_c5_c4_deg": -179.90587965248406
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 0.8700243416410042,
+          "excess_A": 0.42997565835899587
+        }
+      ],
+      "short_heavy_contacts": 236,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 10.439073409400475
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 17,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        10,
+        10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.806409837579123,
+        "c3_o3_p_deg": 90.93202448102875,
+        "o3_p_o5_deg": 77.08062160353353,
+        "p_o5_c5_deg": 120.22636723157284,
+        "c4_c3_o3_p_deg": 16.4913217751014,
+        "c3_o3_p_o5_deg": 103.75704496021848,
+        "o3_p_o5_c5_deg": 172.79150248423804,
+        "p_o5_c5_c4_deg": -179.90587965248406
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 2.489363662718511,
+          "excess_A": 0.48936366271851117
+        }
+      ],
+      "short_heavy_contacts": 247,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 10.439073409400475
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        10,
+        -10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 5.423990957540198,
+        "c3_o3_p_deg": 65.70421790859407,
+        "o3_p_o5_deg": 67.96171251753346,
+        "p_o5_c5_deg": 120.22641511532264,
+        "c4_c3_o3_p_deg": 22.59391076204222,
+        "c3_o3_p_o5_deg": 108.63159983627601,
+        "o3_p_o5_c5_deg": 163.84843605262523,
+        "p_o5_c5_c4_deg": -179.90587481079012
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 4.277919283017966,
+          "excess_A": 2.277919283017966
+        },
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 2.489363662718511,
+          "excess_A": 0.48936366271851117
+        }
+      ],
+      "short_heavy_contacts": 240,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 7.580751542447009
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        15,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 4.7080065520510335,
+        "c3_o3_p_deg": 73.64134320341506,
+        "o3_p_o5_deg": 67.22777755322473,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 19.226824799177024,
+        "c3_o3_p_o5_deg": 106.8275047115393,
+        "o3_p_o5_c5_deg": 166.1960940421809,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 3.682054473275233,
+          "excess_A": 1.6820544732752332
+        },
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 3.271385007987163,
+          "excess_A": 1.271385007987163
+        }
+      ],
+      "short_heavy_contacts": 252,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        0,
+        15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 1.460480989341196,
+        "c3_o3_p_deg": 133.14477153265128,
+        "o3_p_o5_deg": 109.801191461811,
+        "p_o5_c5_deg": 120.22637010618422,
+        "c4_c3_o3_p_deg": 41.31242965029175,
+        "c3_o3_p_o5_deg": 79.12971288188572,
+        "o3_p_o5_c5_deg": -152.57561512994445,
+        "p_o5_c5_c4_deg": -179.90606579644017
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 1.2568022522562257,
+          "excess_A": 0.043197747743774384
+        }
+      ],
+      "short_heavy_contacts": 238,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 11.109546666982236
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 17,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        15,
+        15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.8197363669657873,
+        "c3_o3_p_deg": 95.38627121065255,
+        "o3_p_o5_deg": 72.75097738144129,
+        "p_o5_c5_deg": 120.22637010618422,
+        "c4_c3_o3_p_deg": 13.07810504921695,
+        "c3_o3_p_o5_deg": 105.2423307920642,
+        "o3_p_o5_c5_deg": 176.0552875124101,
+        "p_o5_c5_c4_deg": -179.90606579644017
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 3.271385007987163,
+          "excess_A": 1.271385007987163
+        }
+      ],
+      "short_heavy_contacts": 255,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 11.109546666982236
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 0,
+      "angles_deg": [
+        15,
+        -15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 6.676302267423367,
+        "c3_o3_p_deg": 61.74652365657028,
+        "o3_p_o5_deg": 63.14226049242908,
+        "p_o5_c5_deg": 120.22642221748247,
+        "c4_c3_o3_p_deg": 26.053555425493837,
+        "c3_o3_p_o5_deg": 112.24108461746161,
+        "o3_p_o5_c5_deg": 166.33841421873794,
+        "p_o5_c5_c4_deg": -179.90589281694923
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 5.742745428227673,
+          "excess_A": 3.742745428227673
+        },
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 3.271385007987163,
+          "excess_A": 1.271385007987163
+        }
+      ],
+      "short_heavy_contacts": 245,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 6.83027818715376
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        -15,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.928468298663422,
+        "c3_o3_p_deg": 70.14483126463037,
+        "o3_p_o5_deg": 81.01963079860279,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 12.839443525390966,
+        "c3_o3_p_o5_deg": 105.8034823578353,
+        "o3_p_o5_c5_deg": 169.62414221092618,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 239,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        0,
+        -15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.1061525993037193,
+        "c3_o3_p_deg": 87.4192256238509,
+        "o3_p_o5_deg": 80.65638899538554,
+        "p_o5_c5_deg": 120.22644777253828,
+        "c4_c3_o3_p_deg": 29.44552048382198,
+        "c3_o3_p_o5_deg": 105.74029653229377,
+        "o3_p_o5_c5_deg": 162.17162207648965,
+        "p_o5_c5_c4_deg": -179.9057265226422
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 2.330389608572949,
+          "excess_A": 0.3303896085729492
+        }
+      ],
+      "short_heavy_contacts": 233,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.159015736743639
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        -15,
+        -15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 4.163801463112771,
+        "c3_o3_p_deg": 75.56871125074996,
+        "o3_p_o5_deg": 75.56744396533256,
+        "p_o5_c5_deg": 120.22644777253828,
+        "c4_c3_o3_p_deg": 18.886356672199106,
+        "c3_o3_p_o5_deg": 109.97018254316279,
+        "o3_p_o5_c5_deg": 165.47166792609084,
+        "p_o5_c5_c4_deg": -179.9057265226422
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 2.3827131598216225,
+          "excess_A": 0.38271315982162246
+        }
+      ],
+      "short_heavy_contacts": 242,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.159015736743639
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        -15,
+        15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.630600796850046,
+        "c3_o3_p_deg": 65.33558064096164,
+        "o3_p_o5_deg": 86.14094876363873,
+        "p_o5_c5_deg": 120.22641986152941,
+        "c4_c3_o3_p_deg": 5.902093175928912,
+        "c3_o3_p_o5_deg": 100.20856932810769,
+        "o3_p_o5_c5_deg": 174.02629007434854,
+        "p_o5_c5_c4_deg": -179.90576480772646
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 0.8800128261610675,
+          "excess_A": 0.4199871738389326
+        }
+      ],
+      "short_heavy_contacts": 239,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.015729942271903
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        -10,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.570740029548243,
+        "c3_o3_p_deg": 73.30729929809387,
+        "o3_p_o5_deg": 81.51387956296787,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 15.34346626767571,
+        "c3_o3_p_o5_deg": 105.15790770978569,
+        "o3_p_o5_c5_deg": 167.9374558238626,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 234,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        0,
+        -10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.026219308193664,
+        "c3_o3_p_deg": 85.00517817306611,
+        "o3_p_o5_deg": 81.8363309414648,
+        "p_o5_c5_deg": 120.22635053163131,
+        "c4_c3_o3_p_deg": 26.933052603809237,
+        "c3_o3_p_o5_deg": 105.13019548098319,
+        "o3_p_o5_c5_deg": 163.10918006409383,
+        "p_o5_c5_c4_deg": -179.90570285965188
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 236,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.110512524400276
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        -10,
+        -10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.734710264229613,
+        "c3_o3_p_deg": 77.23252491912794,
+        "o3_p_o5_deg": 78.30557376042806,
+        "p_o5_c5_deg": 120.22635053163131,
+        "c4_c3_o3_p_deg": 19.774551849105688,
+        "c3_o3_p_o5_deg": 107.72285249537073,
+        "o3_p_o5_c5_deg": 165.4069751253155,
+        "p_o5_c5_c4_deg": -179.90570285965188
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 238,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.110512524400276
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        -10,
+        10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.381860690442743,
+        "c3_o3_p_deg": 69.6076837469372,
+        "o3_p_o5_deg": 84.54654494425505,
+        "p_o5_c5_deg": 120.22641633908125,
+        "c4_c3_o3_p_deg": 10.484813500020243,
+        "c3_o3_p_o5_deg": 101.94942904960882,
+        "o3_p_o5_c5_deg": 170.53230357051825,
+        "p_o5_c5_c4_deg": -179.90580782686587
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 0.9777866120300085,
+          "excess_A": 0.32221338796999155
+        }
+      ],
+      "short_heavy_contacts": 235,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.014113915183296
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        -5,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.211238557938892,
+        "c3_o3_p_deg": 76.6369769686504,
+        "o3_p_o5_deg": 82.45709025156229,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 18.217139699888737,
+        "c3_o3_p_o5_deg": 104.38310502114149,
+        "o3_p_o5_c5_deg": 166.35824879426076,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 231,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        0,
+        -5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.9416009405312153,
+        "c3_o3_p_deg": 82.59411835237135,
+        "o3_p_o5_deg": 82.95613821835089,
+        "p_o5_c5_deg": 120.22641691413587,
+        "c4_c3_o3_p_deg": 24.330763977518675,
+        "c3_o3_p_o5_deg": 104.36824592886103,
+        "o3_p_o5_c5_deg": 164.0325434320772,
+        "p_o5_c5_c4_deg": -179.9056628236278
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 231,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.071401475841386
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        -5,
+        -5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.2973987975436665,
+        "c3_o3_p_deg": 78.79174712453943,
+        "o3_p_o5_deg": 81.11558774645492,
+        "p_o5_c5_deg": 120.22641691413587,
+        "c4_c3_o3_p_deg": 20.679466313424705,
+        "c3_o3_p_o5_deg": 105.54228107154648,
+        "o3_p_o5_c5_deg": 165.2490507559923,
+        "p_o5_c5_c4_deg": -179.9056628236278
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 230,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.071401475841386
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        -5,
+        5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.1197708805586797,
+        "c3_o3_p_deg": 74.52105318981931,
+        "o3_p_o5_deg": 83.74202936432204,
+        "p_o5_c5_deg": 120.22638793109999,
+        "c4_c3_o3_p_deg": 15.638004487969903,
+        "c3_o3_p_o5_deg": 103.05803910366815,
+        "o3_p_o5_c5_deg": 167.4690477916235,
+        "p_o5_c5_c4_deg": -179.90570559992804
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 1.1761320014327283,
+          "excess_A": 0.12386799856727171
+        }
+      ],
+      "short_heavy_contacts": 229,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.022938413903532
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        5,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.4983388683060457,
+        "c3_o3_p_deg": 84.04638553954449,
+        "o3_p_o5_deg": 86.40284976872033,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 25.79573715127613,
+        "c3_o3_p_o5_deg": 102.26797930957692,
+        "o3_p_o5_c5_deg": 163.76773699577635,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 230,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        0,
+        5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.759350579267881,
+        "c3_o3_p_deg": 77.79685607231303,
+        "o3_p_o5_deg": 84.97910983071111,
+        "p_o5_c5_deg": 120.22638793109999,
+        "c4_c3_o3_p_deg": 18.77784422503949,
+        "c3_o3_p_o5_deg": 102.34563262023555,
+        "o3_p_o5_c5_deg": 165.83038022245415,
+        "p_o5_c5_c4_deg": -179.90570559992804
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 229,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.022938413903532
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        5,
+        5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.4009984190343756,
+        "c3_o3_p_deg": 81.32552885745476,
+        "o3_p_o5_deg": 86.99877333886658,
+        "p_o5_c5_deg": 120.22638793109999,
+        "c4_c3_o3_p_deg": 22.62489115443744,
+        "c3_o3_p_o5_deg": 101.45500154142069,
+        "o3_p_o5_c5_deg": 164.376692725424,
+        "p_o5_c5_c4_deg": -179.90570559992804
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 228,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.022938413903532
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        5,
+        -5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.5929327100511106,
+        "c3_o3_p_deg": 86.73316000027098,
+        "o3_p_o5_deg": 85.69023179033545,
+        "p_o5_c5_deg": 120.22641691413587,
+        "c4_c3_o3_p_deg": 28.81588344372003,
+        "c3_o3_p_o5_deg": 102.89271325519832,
+        "o3_p_o5_c5_deg": 163.110364132468,
+        "p_o5_c5_c4_deg": -179.9056628236278
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 230,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.071401475841386
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        10,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.154171068856967,
+        "c3_o3_p_deg": 88.31782221079649,
+        "o3_p_o5_deg": 90.01662043880346,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 31.13780545553584,
+        "c3_o3_p_o5_deg": 100.69617714365648,
+        "o3_p_o5_c5_deg": 162.97282594433062,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 225,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        0,
+        10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.6623147241859826,
+        "c3_o3_p_deg": 75.42120788353648,
+        "o3_p_o5_deg": 85.86064770493533,
+        "p_o5_c5_deg": 120.22641633908125,
+        "c4_c3_o3_p_deg": 15.780333851618627,
+        "c3_o3_p_o5_deg": 101.05667333356855,
+        "o3_p_o5_c5_deg": 166.69896612273166,
+        "p_o5_c5_c4_deg": -179.90580782686587
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 1.2865728660638052,
+          "excess_A": 0.01342713393619488
+        }
+      ],
+      "short_heavy_contacts": 231,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.014113915183296
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        10,
+        10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 1.9438795885714055,
+        "c3_o3_p_deg": 81.99780053447951,
+        "o3_p_o5_deg": 90.12877801997892,
+        "p_o5_c5_deg": 120.22641633908125,
+        "c4_c3_o3_p_deg": 23.750781851127407,
+        "c3_o3_p_o5_deg": 99.626234862977,
+        "o3_p_o5_c5_deg": 163.35004019642884,
+        "p_o5_c5_c4_deg": -179.90580782686587
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 225,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.014113915183296
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 17,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        10,
+        -10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.3600452000574186,
+        "c3_o3_p_deg": 94.19022088141,
+        "o3_p_o5_deg": 89.1718920123438,
+        "p_o5_c5_deg": 120.22635053163131,
+        "c4_c3_o3_p_deg": 37.78708253875741,
+        "c3_o3_p_o5_deg": 100.94736649607063,
+        "o3_p_o5_c5_deg": 162.19839097444168,
+        "p_o5_c5_c4_deg": -179.90570285965188
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 2.1624878460690247,
+          "excess_A": 0.16248784606902467
+        }
+      ],
+      "short_heavy_contacts": 230,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.110512524400276
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        15,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 1.8290658962580353,
+        "c3_o3_p_deg": 93.13969672390546,
+        "o3_p_o5_deg": 95.43038664423712,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 38.29277139578481,
+        "c3_o3_p_o5_deg": 98.3847989046268,
+        "o3_p_o5_c5_deg": 162.78106130603413,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 223,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 17,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        0,
+        15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.561788030193309,
+        "c3_o3_p_deg": 73.07068281351515,
+        "o3_p_o5_deg": 86.63812908947487,
+        "p_o5_c5_deg": 120.22641986152941,
+        "c4_c3_o3_p_deg": 12.597903726789427,
+        "c3_o3_p_o5_deg": 99.55842673810778,
+        "o3_p_o5_c5_deg": 167.54235944318043,
+        "p_o5_c5_c4_deg": -179.90576480772646
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 227,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.015729942271903
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance"
+      ]
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        15,
+        15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 1.4829912871459372,
+        "c3_o3_p_deg": 81.75159642161263,
+        "o3_p_o5_deg": 93.4820550639288,
+        "p_o5_c5_deg": 120.22641986152941,
+        "c4_c3_o3_p_deg": 25.11870620387205,
+        "c3_o3_p_o5_deg": 98.08435346225116,
+        "o3_p_o5_c5_deg": 161.3883619097371,
+        "p_o5_c5_c4_deg": -179.90576480772646
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 219,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.015729942271903
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 17,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": []
+    },
+    {
+      "local_basis_axis": 1,
+      "angles_deg": [
+        15,
+        -15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.1807986771323797,
+        "c3_o3_p_deg": 102.29958761549109,
+        "o3_p_o5_deg": 94.70379370481365,
+        "p_o5_c5_deg": 120.22644777253828,
+        "c4_c3_o3_p_deg": 49.26262289340562,
+        "c3_o3_p_o5_deg": 96.78078159604256,
+        "o3_p_o5_c5_deg": 162.44395028790004,
+        "p_o5_c5_c4_deg": -179.9057265226422
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 2.5766148432839144,
+          "excess_A": 0.5766148432839144
+        }
+      ],
+      "short_heavy_contacts": 225,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.159015736743639
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        -15,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.8425048585258503,
+        "c3_o3_p_deg": 48.30697233736354,
+        "o3_p_o5_deg": 42.944281430917236,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": -18.035982265188835,
+        "c3_o3_p_o5_deg": 86.01059421933371,
+        "o3_p_o5_c5_deg": 133.62661425673082,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 2.7709610216617113,
+          "excess_A": 0.7709610216617113
+        }
+      ],
+      "short_heavy_contacts": 248,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        0,
+        -15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 4.359673761969681,
+        "c3_o3_p_deg": 95.95571473029514,
+        "o3_p_o5_deg": 102.53366332847224,
+        "p_o5_c5_deg": 120.22635639407922,
+        "c4_c3_o3_p_deg": 45.14434454273178,
+        "c3_o3_p_o5_deg": 91.5292287107816,
+        "o3_p_o5_c5_deg": -175.70804035698313,
+        "p_o5_c5_c4_deg": -179.90591415622515
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 3.4766882013092903,
+          "excess_A": 1.4766882013092903
+        }
+      ],
+      "short_heavy_contacts": 243,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.339926984481073
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        -15,
+        -15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.868580142664689,
+        "c3_o3_p_deg": 80.21768065060039,
+        "o3_p_o5_deg": 80.86637775114345,
+        "p_o5_c5_deg": 120.22635639407922,
+        "c4_c3_o3_p_deg": 21.66821465143995,
+        "c3_o3_p_o5_deg": 103.3493182274018,
+        "o3_p_o5_c5_deg": 163.30269481677783,
+        "p_o5_c5_c4_deg": -179.90591415622515
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 2.7709610216617113,
+          "excess_A": 0.7709610216617113
+        }
+      ],
+      "short_heavy_contacts": 255,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.339926984481073
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        -15,
+        15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 4.23784798013319,
+        "c3_o3_p_deg": 31.829504998792356,
+        "o3_p_o5_deg": 21.067223323855806,
+        "p_o5_c5_deg": 120.22629768676057,
+        "c4_c3_o3_p_deg": -58.7534644609554,
+        "c3_o3_p_o5_deg": 33.842250216195254,
+        "o3_p_o5_c5_deg": 96.41956345951024,
+        "p_o5_c5_c4_deg": -179.90594849619742
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 3.9341546734165544,
+          "excess_A": 1.9341546734165544
+        },
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 2.7709610216617113,
+          "excess_A": 0.7709610216617113
+        }
+      ],
+      "short_heavy_contacts": 263,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.008810290138078
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        -10,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.626154193799252,
+        "c3_o3_p_deg": 58.392295150147866,
+        "o3_p_o5_deg": 56.26778854190839,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": -3.537262424827989,
+        "c3_o3_p_o5_deg": 97.56364825862448,
+        "o3_p_o5_c5_deg": 145.32287686921725,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 2.052825424593053,
+          "excess_A": 0.05282542459305306
+        }
+      ],
+      "short_heavy_contacts": 239,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        0,
+        -10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.781598636705581,
+        "c3_o3_p_deg": 92.85901122649291,
+        "o3_p_o5_deg": 98.79344134553831,
+        "p_o5_c5_deg": 120.22634546003695,
+        "c4_c3_o3_p_deg": 38.776268394039846,
+        "c3_o3_p_o5_deg": 96.15474426778573,
+        "o3_p_o5_c5_deg": 178.80848094571417,
+        "p_o5_c5_c4_deg": -179.90583921632225
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 2.7486313406908174,
+          "excess_A": 0.7486313406908174
+        }
+      ],
+      "short_heavy_contacts": 238,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.213262692490265
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        -10,
+        -10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.8777645529331,
+        "c3_o3_p_deg": 80.10964281032132,
+        "o3_p_o5_deg": 81.75659788873892,
+        "p_o5_c5_deg": 120.22634546003695,
+        "c4_c3_o3_p_deg": 21.55788651211068,
+        "c3_o3_p_o5_deg": 103.41970546807805,
+        "o3_p_o5_c5_deg": 163.86020089087683,
+        "p_o5_c5_c4_deg": -179.90583921632225
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 2.052825424593053,
+          "excess_A": 0.05282542459305306
+        }
+      ],
+      "short_heavy_contacts": 244,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.213262692490265
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        -10,
+        10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.165403680075933,
+        "c3_o3_p_deg": 40.40325761180238,
+        "o3_p_o5_deg": 33.697033977780116,
+        "p_o5_c5_deg": 120.22635750166339,
+        "c4_c3_o3_p_deg": -33.53888242884411,
+        "c3_o3_p_o5_deg": 70.36001210582124,
+        "o3_p_o5_c5_deg": 122.21095264974267,
+        "p_o5_c5_c4_deg": -179.9058720686643
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 2.5170365210277046,
+          "excess_A": 0.5170365210277046
+        },
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 2.052825424593053,
+          "excess_A": 0.05282542459305306
+        }
+      ],
+      "short_heavy_contacts": 239,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 8.98932729663586
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        -5,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.6297905787274263,
+        "c3_o3_p_deg": 69.82552050041494,
+        "o3_p_o5_deg": 70.85394471169164,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 9.978091905717868,
+        "c3_o3_p_o5_deg": 103.19171771184013,
+        "o3_p_o5_c5_deg": 155.7470618294287,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 1.2335092666476892,
+          "excess_A": 0.06649073335231082
+        }
+      ],
+      "short_heavy_contacts": 234,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        0,
+        -5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.2661956260331246,
+        "c3_o3_p_deg": 87.80722323775163,
+        "o3_p_o5_deg": 92.85011962804475,
+        "p_o5_c5_deg": 120.22642421437743,
+        "c4_c3_o3_p_deg": 31.067302805444832,
+        "c3_o3_p_o5_deg": 100.46358604942988,
+        "o3_p_o5_c5_deg": 172.41702258523233,
+        "p_o5_c5_c4_deg": -179.90575090579497
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 2.054251157985165,
+          "excess_A": 0.05425115798516522
+        }
+      ],
+      "short_heavy_contacts": 234,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.113438913106483
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        -5,
+        -5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.872337499680698,
+        "c3_o3_p_deg": 80.09845932917804,
+        "o3_p_o5_deg": 82.80353246870105,
+        "p_o5_c5_deg": 120.22642421437743,
+        "c4_c3_o3_p_deg": 21.53910510551209,
+        "c3_o3_p_o5_deg": 103.45152319640712,
+        "o3_p_o5_c5_deg": 164.405603714017,
+        "p_o5_c5_c4_deg": -179.90575090579497
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 237,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.113438913106483
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        -5,
+        5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.5904919308386942,
+        "c3_o3_p_deg": 58.290807901421815,
+        "o3_p_o5_deg": 57.23209160856919,
+        "p_o5_c5_deg": 120.22638105430593,
+        "c4_c3_o3_p_deg": -3.680834899856804,
+        "c3_o3_p_o5_deg": 97.7841718962217,
+        "o3_p_o5_c5_deg": 145.7974732613811,
+        "p_o5_c5_c4_deg": -179.9057534451266
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 230,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.00048869393356
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        5,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.248249597464497,
+        "c3_o3_p_deg": 87.93997518466679,
+        "o3_p_o5_deg": 94.08553831496387,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 31.190693201436982,
+        "c3_o3_p_o5_deg": 100.2781859090176,
+        "o3_p_o5_c5_deg": 173.00400160943713,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 228,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 17,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        0,
+        5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.5936028559242916,
+        "c3_o3_p_deg": 69.88839106286753,
+        "o3_p_o5_deg": 72.05537303003642,
+        "p_o5_c5_deg": 120.22638105430593,
+        "c4_c3_o3_p_deg": 10.036177262686477,
+        "c3_o3_p_o5_deg": 103.32302212790876,
+        "o3_p_o5_c5_deg": 156.21163250114614,
+        "p_o5_c5_c4_deg": -179.9057534451266
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 1.110942043625986,
+          "excess_A": 0.189057956374014
+        }
+      ],
+      "short_heavy_contacts": 225,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.00048869393356
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        5,
+        5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.818811086853664,
+        "c3_o3_p_deg": 80.39127440279188,
+        "o3_p_o5_deg": 85.37008094609862,
+        "p_o5_c5_deg": 120.22638105430593,
+        "c4_c3_o3_p_deg": 21.810059270918483,
+        "c3_o3_p_o5_deg": 103.39739130311294,
+        "o3_p_o5_c5_deg": 165.46785784112933,
+        "p_o5_c5_c4_deg": -179.9057534451266
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 222,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 17,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.00048869393356
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        5,
+        -5
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.776206709849466,
+        "c3_o3_p_deg": 92.87664020727283,
+        "o3_p_o5_deg": 99.84278752694203,
+        "p_o5_c5_deg": 120.22642421437743,
+        "c4_c3_o3_p_deg": 38.78333403800315,
+        "c3_o3_p_o5_deg": 95.90692805334608,
+        "o3_p_o5_c5_deg": 179.41235395172208,
+        "p_o5_c5_c4_deg": -179.90575090579497
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 2.66564085830752,
+          "excess_A": 0.66564085830752
+        }
+      ],
+      "short_heavy_contacts": 231,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.113438913106483
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        10,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 3.7602754294309775,
+        "c3_o3_p_deg": 93.01863929431836,
+        "o3_p_o5_deg": 101.05768552388969,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 38.9253416417136,
+        "c3_o3_p_o5_deg": 95.5557607681765,
+        "o3_p_o5_c5_deg": -179.932883847087,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 2.582595418371748,
+          "excess_A": 0.5825954183717479
+        }
+      ],
+      "short_heavy_contacts": 224,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        0,
+        10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.5392876163957774,
+        "c3_o3_p_deg": 58.16990369739747,
+        "o3_p_o5_deg": 58.21412001969958,
+        "p_o5_c5_deg": 120.22635750166339,
+        "c4_c3_o3_p_deg": -3.845727109230668,
+        "c3_o3_p_o5_deg": 97.92203518332721,
+        "o3_p_o5_c5_deg": 146.127890605866,
+        "p_o5_c5_c4_deg": -179.9058720686643
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 1.267351608218433,
+          "excess_A": 0.03264839178156698
+        }
+      ],
+      "short_heavy_contacts": 224,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 8.98932729663586
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        10,
+        10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.771708732705097,
+        "c3_o3_p_deg": 80.71060352020883,
+        "o3_p_o5_deg": 86.89858865693849,
+        "p_o5_c5_deg": 120.22635750166339,
+        "c4_c3_o3_p_deg": 22.124654562031726,
+        "c3_o3_p_o5_deg": 103.30952103454327,
+        "o3_p_o5_c5_deg": 165.9923597109092,
+        "p_o5_c5_c4_deg": -179.9058720686643
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 1.2064140669943426,
+          "excess_A": 0.09358593300565743
+        }
+      ],
+      "short_heavy_contacts": 215,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 8.98932729663586
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        10,
+        -10
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 4.989641592253514,
+        "c3_o3_p_deg": 97.42134705636745,
+        "o3_p_o5_deg": 106.28742325895861,
+        "p_o5_c5_deg": 120.22634546003695,
+        "c4_c3_o3_p_deg": 50.152790028788075,
+        "c3_o3_p_o5_deg": 86.51295010594153,
+        "o3_p_o5_c5_deg": -169.75532875039224,
+        "p_o5_c5_c4_deg": -179.90583921632225
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 4.081799391061708,
+          "excess_A": 2.0817993910617076
+        }
+      ],
+      "short_heavy_contacts": 233,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.213262692490265
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        15,
+        0
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 4.344578312397319,
+        "c3_o3_p_deg": 96.02391302222735,
+        "o3_p_o5_deg": 105.59266317102383,
+        "p_o5_c5_deg": 120.22635531245488,
+        "c4_c3_o3_p_deg": 45.18624317518064,
+        "c3_o3_p_o5_deg": 90.42028451745705,
+        "o3_p_o5_c5_deg": -173.7340219989867,
+        "p_o5_c5_c4_deg": -179.90591372570867
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 3.2574693681074125,
+          "excess_A": 1.2574693681074125
+        },
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 2.4970777907872233,
+          "excess_A": 0.49707779078722325
+        }
+      ],
+      "short_heavy_contacts": 221,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.042103860203808
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        0,
+        15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.7023600512157224,
+        "c3_o3_p_deg": 47.523690147532875,
+        "o3_p_o5_deg": 45.05111311123746,
+        "p_o5_c5_deg": 120.22629768676057,
+        "c4_c3_o3_p_deg": -19.563704367567098,
+        "c3_o3_p_o5_deg": 86.12099963648926,
+        "o3_p_o5_c5_deg": 134.73153936088943,
+        "p_o5_c5_c4_deg": -179.90594849619742
+      },
+      "new_outliers_elsewhere": [],
+      "short_heavy_contacts": 225,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.008810290138078
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 18,
+            "long_links": 18,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        15,
+        15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 2.711993164924588,
+        "c3_o3_p_deg": 81.15773091032202,
+        "o3_p_o5_deg": 88.60226100758806,
+        "p_o5_c5_deg": 120.22629768676057,
+        "c4_c3_o3_p_deg": 22.580966107930962,
+        "c3_o3_p_o5_deg": 103.17810352200871,
+        "o3_p_o5_c5_deg": 166.52118782680688,
+        "p_o5_c5_c4_deg": -179.90594849619742
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 2.4970777907872233,
+          "excess_A": 0.49707779078722325
+        },
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 1.0805010483026922,
+          "excess_A": 0.21949895169730782
+        }
+      ],
+      "short_heavy_contacts": 210,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 16,
+            "long_links": 18,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.008810290138078
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere"
+      ]
+    },
+    {
+      "local_basis_axis": 2,
+      "angles_deg": [
+        15,
+        -15
+      ],
+      "target": {
+        "chain_index": 1,
+        "left_residue_index": 65,
+        "right_residue_index": 66,
+        "bond_present": true,
+        "left_residue_name": "DC",
+        "right_residue_name": "DG",
+        "o3p_A": 6.30298555594763,
+        "c3_o3_p_deg": 97.8895760657381,
+        "o3_p_o5_deg": 107.93632722765516,
+        "p_o5_c5_deg": 120.22635639407922,
+        "c4_c3_o3_p_deg": 58.119891622151265,
+        "c3_o3_p_o5_deg": 78.55414192788076,
+        "o3_p_o5_c5_deg": -161.46224683616984,
+        "p_o5_c5_c4_deg": -179.90591415622515
+      },
+      "new_outliers_elsewhere": [
+        {
+          "chain_index": 0,
+          "left_residue_index": 29,
+          "right_residue_index": 30,
+          "frames": [
+            29,
+            30
+          ],
+          "baseline_A": 1.451778343701825,
+          "observed_A": 5.519283042600978,
+          "excess_A": 3.5192830426009776
+        },
+        {
+          "chain_index": 1,
+          "left_residue_index": 64,
+          "right_residue_index": 65,
+          "frames": [
+            31,
+            30
+          ],
+          "baseline_A": 1.0648391516909477,
+          "observed_A": 2.4970777907872233,
+          "excess_A": 0.49707779078722325
+        }
+      ],
+      "short_heavy_contacts": 235,
+      "triage": {
+        "status": "failed",
+        "failures": [
+          "out_of_screen_link_length",
+          "short_heavy_atom_contacts"
+        ],
+        "o3p_screen_A": [
+          1.3,
+          2.0
+        ],
+        "per_chain": [
+          {
+            "chain_index": 0,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 15,
+            "long_links": 19,
+            "min_o3p_A": 0.3210145026639666,
+            "max_o3p_A": 9.339926984481073
+          },
+          {
+            "chain_index": 1,
+            "expected_links": 47,
+            "missing_links": 0,
+            "unmeasured_links": 0,
+            "short_links": 17,
+            "long_links": 19,
+            "min_o3p_A": 0.5447589477406755,
+            "max_o3p_A": 10.35124325672834
+          }
+        ]
+      },
+      "failures": [
+        "target_distance",
+        "new_outliers_elsewhere",
+        "short_heavy_contacts"
+      ]
+    }
+  ],
+  "selected": {
+    "local_basis_axis": 1,
+    "angles_deg": [
+      15,
+      0
+    ],
+    "target": {
+      "chain_index": 1,
+      "left_residue_index": 65,
+      "right_residue_index": 66,
+      "bond_present": true,
+      "left_residue_name": "DC",
+      "right_residue_name": "DG",
+      "o3p_A": 1.8290658962580353,
+      "c3_o3_p_deg": 93.13969672390546,
+      "o3_p_o5_deg": 95.43038664423712,
+      "p_o5_c5_deg": 120.22635531245488,
+      "c4_c3_o3_p_deg": 38.29277139578481,
+      "c3_o3_p_o5_deg": 98.3847989046268,
+      "o3_p_o5_c5_deg": 162.78106130603413,
+      "p_o5_c5_c4_deg": -179.90591372570867
+    },
+    "new_outliers_elsewhere": [],
+    "short_heavy_contacts": 223,
+    "triage": {
+      "status": "failed",
+      "failures": [
+        "out_of_screen_link_length",
+        "short_heavy_atom_contacts"
+      ],
+      "o3p_screen_A": [
+        1.3,
+        2.0
+      ],
+      "per_chain": [
+        {
+          "chain_index": 0,
+          "expected_links": 47,
+          "missing_links": 0,
+          "unmeasured_links": 0,
+          "short_links": 15,
+          "long_links": 18,
+          "min_o3p_A": 0.3210145026639666,
+          "max_o3p_A": 9.042103860203808
+        },
+        {
+          "chain_index": 1,
+          "expected_links": 47,
+          "missing_links": 0,
+          "unmeasured_links": 0,
+          "short_links": 18,
+          "long_links": 17,
+          "min_o3p_A": 0.5447589477406755,
+          "max_o3p_A": 10.35124325672834
+        }
+      ]
+    },
+    "failures": []
+  }
+}

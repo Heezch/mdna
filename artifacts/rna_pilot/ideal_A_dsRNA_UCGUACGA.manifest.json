@@ -1,0 +1,76 @@
+{
+  "created_utc": "2026-10-26T07:47:42.712167+00:00",
+  "status": "idealized starting model; scientific validation pending",
+  "generator": "WinCoot Python API ideal_nucleic_acid",
+  "generator_api": "https://www.mrc-lmb.cam.ac.uk/lucrezia/libcootapi-documentation/coot_api.html",
+  "python_executable": "E:\\WinCoot\\bin\\python.exe",
+  "coot_module": "E:\\WinCoot\\lib\\python3.12\\site-packages\\coot.py",
+  "coot_prefix": "E:\\WinCoot",
+  "coot_data_dir": "E:\\WinCoot\\share\\coot",
+  "parameters": {
+    "polymer": "RNA",
+    "form": "A",
+    "single_stranded_flag": 0,
+    "input_sequence_5_to_3": "UCGUACGA",
+    "sequence_scope": "first strand; Coot generated the paired strand"
+  },
+  "coot_molecule_id": 0,
+  "coot_writer_status": 0,
+  "coot_counts": {
+    "chains": 2,
+    "residues": 16,
+    "atoms": 340
+  },
+  "pdb_summary": {
+    "chains": [
+      "A",
+      "B"
+    ],
+    "residues_per_chain": {
+      "A": 8,
+      "B": 8
+    },
+    "residue_names_by_chain": {
+      "A": "UCGUACGA",
+      "B": "UCGUACGA"
+    },
+    "o3_prime_to_next_p_distance_angstrom": [
+      1.6047358038007382,
+      1.6049713393079639,
+      1.6050087227177303,
+      1.6046071170227305,
+      1.6041570995385708,
+      1.6040492511141906,
+      1.604373397934534,
+      1.603999376558483,
+      1.6046610233940373,
+      1.6042721090887293,
+      1.604206969190696,
+      1.6041084751350203,
+      1.60386564275191,
+      1.6044902617342374
+    ],
+    "o3_prime_to_next_p_distance_range_angstrom": [
+      1.60386564275191,
+      1.6050087227177303
+    ],
+    "atom_name_count": 27,
+    "contains_ribose_o2_prime": true
+  },
+  "artifact": {
+    "path": "artifacts\\rna_pilot\\ideal_A_dsRNA_UCGUACGA.pdb",
+    "size_bytes": 27885,
+    "sha256": "4f2b08e521ecd2f015783a2e146ce06434c2d7feb267b3cfb283a426273e98bb"
+  },
+  "reference_candidate": {
+    "entry": "4U3R",
+    "url": "https://www.rcsb.org/structure/4U3R",
+    "role": "experimental comparison candidate; coordinates not locally audited"
+  },
+  "limitations": [
+    "Ideal A-form initialization, not an experimental structure or fit.",
+    "The generator covers standard RNA A/C/G/U only.",
+    "No gap closure, modified nucleotides, XNAs, or force-field relaxation.",
+    "The 4U3R reference coordinates have not yet been downloaded or compared."
+  ]
+}

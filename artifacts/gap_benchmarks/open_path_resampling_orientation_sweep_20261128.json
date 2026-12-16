@@ -1,0 +1,174 @@
+{
+  "seed": 20261128,
+  "source_sha256": "358d5c51624024ececef6e6fba39fd117a40e973c1a3666497253c0aa19625e6",
+  "source_report": "open_path_resampling_adjacent_20261128_round10.json",
+  "fixed_frame_centers": true,
+  "baseline_short_heavy_contacts": 231,
+  "baseline_triage": {
+    "status": "failed",
+    "failures": [
+      "out_of_screen_link_length",
+      "short_heavy_atom_contacts"
+    ],
+    "o3p_screen_A": [
+      1.3,
+      2.0
+    ],
+    "per_chain": [
+      {
+        "chain_index": 0,
+        "expected_links": 47,
+        "missing_links": 0,
+        "unmeasured_links": 0,
+        "short_links": 15,
+        "long_links": 18,
+        "min_o3p_A": 0.3210145026639666,
+        "max_o3p_A": 9.042103860203808
+      },
+      {
+        "chain_index": 1,
+        "expected_links": 47,
+        "missing_links": 0,
+        "unmeasured_links": 0,
+        "short_links": 18,
+        "long_links": 18,
+        "min_o3p_A": 0.5447589477406755,
+        "max_o3p_A": 10.35124325672834
+      }
+    ]
+  },
+  "mode": "multi_link_sweep",
+  "angle_windows_deg": {
+    "c3_o3_p_deg": [
+      100,
+      140
+    ],
+    "o3_p_o5_deg": [
+      90,
+      130
+    ],
+    "p_o5_c5_deg": [
+      95,
+      135
+    ]
+  },
+  "baseline_angle_outliers": {
+    "c3_o3_p_deg": 28,
+    "o3_p_o5_deg": 69,
+    "p_o5_c5_deg": 0
+  },
+  "steps": [
+    {
+      "chain_index": 1,
+      "frames": [
+        30,
+        29
+      ],
+      "before_A": 2.8525515452995878,
+      "within_rotation_cap": 72,
+      "distance_pass": 9,
+      "contacts_and_links_pass": 5,
+      "angle_pass": 3,
+      "status": "accepted",
+      "local_basis_axis": 1,
+      "angles_deg": [
+        15,
+        15
+      ],
+      "after_A": 1.4829912871459372,
+      "short_heavy_contacts": 219,
+      "angle_outliers": {
+        "c3_o3_p_deg": 28,
+        "o3_p_o5_deg": 68,
+        "p_o5_c5_deg": 0
+      }
+    },
+    {
+      "chain_index": 0,
+      "frames": [
+        10,
+        11
+      ],
+      "before_A": 2.009001488424122,
+      "within_rotation_cap": 72,
+      "distance_pass": 18,
+      "contacts_and_links_pass": 2,
+      "angle_pass": 1,
+      "status": "accepted",
+      "local_basis_axis": 1,
+      "angles_deg": [
+        -5,
+        0
+      ],
+      "after_A": 1.9765100312781128,
+      "short_heavy_contacts": 219,
+      "angle_outliers": {
+        "c3_o3_p_deg": 28,
+        "o3_p_o5_deg": 68,
+        "p_o5_c5_deg": 0
+      }
+    }
+  ],
+  "max_frame_rotation_deg": 15.000000000000009,
+  "final_angle_outliers": {
+    "c3_o3_p_deg": 28,
+    "o3_p_o5_deg": 68,
+    "p_o5_c5_deg": 0
+  },
+  "final_triage": {
+    "status": "failed",
+    "failures": [
+      "out_of_screen_link_length",
+      "short_heavy_atom_contacts"
+    ],
+    "o3p_screen_A": [
+      1.3,
+      2.0
+    ],
+    "per_chain": [
+      {
+        "chain_index": 0,
+        "expected_links": 47,
+        "missing_links": 0,
+        "unmeasured_links": 0,
+        "short_links": 15,
+        "long_links": 16,
+        "min_o3p_A": 0.3210145026639666,
+        "max_o3p_A": 9.015729942271903
+      },
+      {
+        "chain_index": 1,
+        "expected_links": 47,
+        "missing_links": 0,
+        "unmeasured_links": 0,
+        "short_links": 18,
+        "long_links": 17,
+        "min_o3p_A": 0.5447589477406755,
+        "max_o3p_A": 10.35124325672834
+      }
+    ]
+  },
+  "final_short_heavy_contacts": 219,
+  "torsion_changes": {
+    "c4_c3_o3_p_deg": {
+      "measured_pairs": 94,
+      "p95_abs_change_deg": 3.4039863842553237,
+      "max_abs_change_deg": 77.87464527686404
+    },
+    "c3_o3_p_o5_deg": {
+      "measured_pairs": 94,
+      "p95_abs_change_deg": 6.77614692682252,
+      "max_abs_change_deg": 117.82238016222209
+    },
+    "o3_p_o5_c5_deg": {
+      "measured_pairs": 94,
+      "p95_abs_change_deg": 10.759731261301742,
+      "max_abs_change_deg": 81.52506740584049
+    },
+    "p_o5_c5_c4_deg": {
+      "measured_pairs": 94,
+      "p95_abs_change_deg": 9.793803705804206e-06,
+      "max_abs_change_deg": 0.00014891798221583485
+    }
+  }
+}
