@@ -20,3 +20,8 @@ docs/notebooks/data/filament_dataset/
 docs/notebooks/data/filament_dataset*.zip
 docs/notebooks/data/filament_dataset*.tar
 docs/notebooks/data/filament_dataset*.tar.gz
+
+# Heavy binary reference archives & pre-b4608b3 local backups (kept on disk, excluded from git)
+artifacts/rna_pilot/reference/ion_series/*.cif.gz
+artifacts/rna_pilot/reference/ion_series/*.pdf
+artifacts/gap_benchmarks/*_local_pre_b4608b3.json
