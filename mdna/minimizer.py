@@ -117,15 +117,12 @@ class Minimizer:
             simple: If True, use simple (fixed-sweep) equilibration instead of
                 the adaptive convergence protocol.
             equilibrate_writhe: If True, additionally equilibrate the writhe
-                for circular DNA.  Requires ``simple=True``.
+                for circular DNA.  Always uses simple equilibration.
             endpoints_fixed: If True, the first and last base pairs are held
                 fixed during the simulation.
             fixed: List of base-pair indices to keep fixed.
             dump_every: Save a trajectory snapshot every *n* MC sweeps.
             plot: If True, plot the energy trace during full equilibration.
-
-        Raises:
-            ValueError: If ``equilibrate_writhe=True`` with ``simple=False``.
         """
         # Set the parameters
         self.endpoints_fixed = endpoints_fixed
@@ -137,10 +134,8 @@ class Minimizer:
         minimizer = self._initialize_mc_engine()    
 
         # Run the Monte Carlo simulation
-        if equilibrate_writhe:
+        if simple or equilibrate_writhe:
             self.out = minimizer.equilibrate_simple(equilibrate_writhe=equilibrate_writhe,dump_every=dump_every)
-        elif not simple and equilibrate_writhe:
-            raise ValueError("Minimization of writhe is only supported for simple equilibration.")
         else:
             self.out = minimizer.equilibrate(dump_every=dump_every,plot_equi=plot)
 

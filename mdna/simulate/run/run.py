@@ -314,7 +314,7 @@ class Run:
             if not E_equi:
                 E_new = np.mean(equi_energies)
                 print(f"E = %.2f kT"%(E_new))
-                if E_new*sign_dE < E_curr*sign_dE:
+                if E_new*sign_dE <= E_curr*sign_dE:  # <= so a frozen structure (sign 0) also stops
                     E_num_below +=1
                     if E_num_below >= num_below_max:
                         E_equi = True
@@ -327,7 +327,7 @@ class Run:
             if not wr_equi:
                 wr_new = np.mean(equi_writhe)
                 print(f"wr = %.2f"%(wr_new))
-                if wr_new*sign_dwr < wr_curr*sign_dwr:
+                if wr_new*sign_dwr <= wr_curr*sign_dwr:
                     wr_num_below +=1
                     if wr_num_below >= num_below_max:
                         wr_equi = True
