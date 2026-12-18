@@ -15,6 +15,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 ### Fixed
 - `mutate(complementary=True)` raised a KeyError for residues on the second strand, and pairs shifted after non-canonical or methylated bases; residues now pair by chain position, within the strands given by `chainids`.
 - `connect()` no longer depends on where the DNA sits: away from the origin the linker's base pairs were pulled apart (up to 80 A at 50 nm).
+- `connect()` spaces the linker evenly between the two strands; the steps at both joins were longer than the rest (5.4 against 3.0 A in a 14 bp linker).
 - NumPy 2 support (`np.NaN` in `GrooveAnalysis`).
 - A debug print in `Mutate`.
 - `minimize(simple=True)` ran full equilibration unless `equilibrate_writhe=True` was also given; it now runs simple equilibration.

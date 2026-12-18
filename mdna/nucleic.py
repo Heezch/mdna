@@ -1054,9 +1054,9 @@ class Connector:
             # Guess the shape of the spline C by interpolating the start and end points
             # Note, we add to extra base pairs to account for the double count of the start and end points of the original strands
             control_points_C = self._interplotate_points(self.start[0], self.end[0], self.n_bp+2)# if opti else self.n_bp)
-            distance = np.linalg.norm(self.start-self.end)
+            distance = np.linalg.norm(self.start[0]-self.end[0])
             # Create frames object with the sequence and shape of spline C while squishing the correct number of BPs in the spline
-            spline_C = SplineFrames(control_points=control_points_C, frame_spacing=distance/len(control_points_C),n_bp=self.n_bp+2)
+            spline_C = SplineFrames(control_points=control_points_C, frame_spacing=distance/(self.n_bp+1),n_bp=self.n_bp+2)
         else:
             spline_C = SplineFrames(control_points=control_points,frame_spacing=0.34, initial_frame=self.start)
 

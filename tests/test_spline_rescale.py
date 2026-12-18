@@ -1,4 +1,5 @@
 import numpy as np
+import pytest
 
 import mdna
 from mdna.spline import SplineFrames
@@ -22,3 +23,14 @@ def largest_linker_step(offset):
 
 def test_connect_does_not_depend_on_where_the_dna_is():
     assert abs(largest_linker_step(np.zeros(3)) - largest_linker_step(np.array([50.0, 0, 0]))) < 0.01
+
+
+@pytest.mark.parametrize("n_bp", [1, 5, 14, 60])
+def test_linker_steps_are_even(n_bp):
+    a = mdna.make(sequence="GACGTTCAGC", control_points=POINTS)
+    b = mdna.make(sequence="GACGTTCAGC", control_points=POINTS + [8, 1, 0])
+    connected = mdna.connect(a, b, n_bp=n_bp, minimize=False)
+    assert len(connected.sequence) == 20 + n_bp
+    origins = np.asarray(connected.get_frames())[:, -1, 0]
+    steps = np.linalg.norm(np.diff(origins, axis=0), axis=1)[9:10 + n_bp]  # from the last bp of a to the first of b
+    assert np.ptp(steps) < 1e-3, steps
