@@ -1,3 +1,5 @@
+import warnings
+
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.spatial.transform import Rotation as R
@@ -138,6 +140,13 @@ class Minimizer:
             self.out = minimizer.equilibrate_simple(equilibrate_writhe=equilibrate_writhe,dump_every=dump_every)
         else:
             self.out = minimizer.equilibrate(dump_every=dump_every,plot_equi=plot)
+
+        # confs[0] is the starting structure
+        if np.array_equal(self.out['confs'][0], self.out['last']):
+            hint = " Check that the control points of this circular structure end where they start." if self.circular else ""
+            if exvol_rad > 0:
+                hint += f" A smaller exvol_rad (now {exvol_rad} nm) may also help."
+            warnings.warn(f"No Monte Carlo move was accepted, so the structure was not relaxed.{hint}", UserWarning, stacklevel=3)
 
         # Update the reference frames
         positions, triads = self._get_positions_and_triads()

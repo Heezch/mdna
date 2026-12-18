@@ -1,3 +1,5 @@
+import warnings
+
 import numpy as np
 import pytest
 
@@ -19,7 +21,8 @@ def test_frames_layout_matches_its_documentation():
     assert (np.einsum("ij,ij->i", step / np.linalg.norm(step, axis=1)[:, None], frames[:-1, -1, 3]) > 0.98).all()  # z is the axis
 
 
-# with a 2 nm excluded volume this small ring accepts no moves, and simple equilibration used to loop forever
+# this ring does not repeat its first point, so it has a 3 nm gap; with a 2 nm excluded volume no move is accepted,
+# and simple equilibration used to loop forever
 @pytest.mark.parametrize("exvol_rad", [0.0, 2.0])
 @pytest.mark.parametrize("simple", [False, True])
 def test_both_relaxation_modes_record_energy_per_cycle(simple, exvol_rad):
@@ -30,3 +33,17 @@ def test_both_relaxation_modes_record_energy_per_cycle(simple, exvol_rad):
     assert ("energy" in out) == simple  # only equilibrate_simple returns this key
     energies = np.asarray(out["energies"])
     assert energies.ndim == 2 and len(energies) > 1 and (np.diff(energies[:, 0]) > 0).all(), energies.shape
+
+
+def test_minimize_warns_only_when_nothing_moved():
+    t = np.linspace(0, 2 * np.pi, 9)
+    closed = np.c_[3 * np.cos(t), 3 * np.sin(t), 0 * t]
+
+    def minimize_ring(points):
+        mdna.make(control_points=points, circular=True, n_bp=60).minimize(simple=True)
+
+    with pytest.warns(UserWarning, match="No Monte Carlo move was accepted.*end where they start"):
+        minimize_ring(closed[:-1])
+    with warnings.catch_warnings():
+        warnings.filterwarnings("error", message="No Monte Carlo move")
+        minimize_ring(closed)
