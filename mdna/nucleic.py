@@ -746,7 +746,7 @@ class Nucleic:
 
         # TODO: Check if valid letters in mutations dictionary
 
-        mutant = Mutate(self.traj[frame], mutations, complementary=complementary, verbose=verbose)
+        mutant = Mutate(self.traj[frame], mutations, complementary=complementary, verbose=verbose, chainids=self.chainids)
         self.traj = mutant.get_traj()
         # Update sequence
         self.sequence = ''.join(get_sequence_letters(self.traj, leading_chain=self.chainids[0]))

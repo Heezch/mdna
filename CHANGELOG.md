@@ -13,7 +13,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 - Rescaling a spline to `n_bp` scales about the control points' centroid instead of the origin, so the structure stays where its control points are. Shapes centred on the origin are unchanged.
 
 ### Fixed
-- `mutate(complementary=True)` raised a KeyError for residues on the second strand, and pairs shifted after non-canonical or methylated bases; residues now pair by chain position.
+- `mutate(complementary=True)` raised a KeyError for residues on the second strand, and pairs shifted after non-canonical or methylated bases; residues now pair by chain position, within the strands given by `chainids`.
 - `connect()` no longer depends on where the DNA sits: away from the origin the linker's base pairs were pulled apart (up to 80 A at 50 nm).
 - NumPy 2 support (`np.NaN` in `GrooveAnalysis`).
 - A debug print in `Mutate`.

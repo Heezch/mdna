@@ -286,7 +286,7 @@ class Mutate:
         ```
     """
 
-    def __init__(self, traj, mutations, complementary=True, verbose=False):
+    def __init__(self, traj, mutations, complementary=True, verbose=False, chainids=(0, 1)):
         """Initialize mutation.
 
         Args:
@@ -295,12 +295,14 @@ class Mutate:
                 one-letter base code.
             complementary (bool): Automatically mutate the complementary strand.
             verbose (bool): Print diagnostic messages.
+            chainids (sequence[int]): Chain indices of the two DNA strands.
         """
     
         self.traj = traj
         self.complementary = complementary
         self.verbose = verbose
         self.mutations = mutations
+        self.chainids = chainids
         self.current_resid = 0
         self.mutate()
         
@@ -354,7 +356,7 @@ class Mutate:
     def make_complementary_mutations(self, traj, mutations, base_pair_map):
         
         # Get the basepair dictionary of the trajectory
-        basepair_dict = get_base_pair_dict(traj)
+        basepair_dict = get_base_pair_dict(traj, self.chainids)
 
         # Iterate over a static list of dictionary items to avoid RuntimeError
         for idx, base in list(mutations.items()):
