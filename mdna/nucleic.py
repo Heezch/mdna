@@ -677,7 +677,8 @@ class Nucleic:
 
         After minimization, ``self.minimizer.out`` holds the Monte Carlo trace: ``out["confs"]`` has shape
         (n_snapshots, n_bp, 4, 4), base-pair frames as homogeneous matrices (position in ``[:, :, :3, 3]``, nm),
-        and ``out["energies"]`` one row per snapshot (sweep, energy in kT).
+        and ``out["energies"]`` the energy trace in kT. Full equilibration gives one row per 5 sweeps, whatever
+        ``dump_every`` is: (sweep, energy, fitted decay). Simple equilibration gives one row per snapshot: (sweep, energy).
 
         Notes:
 

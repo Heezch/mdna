@@ -345,7 +345,7 @@ class Run:
         out = {
             "last" :  np.copy(self.chain.conf),
             "energy": equi_energies,
-            "energies": np.array(dump_energies),  # (cycle, energy) at each dumped snapshot, as in equilibrate()
+            "energies": np.array(dump_energies),  # (cycle, energy) at each dumped snapshot
             "confs":  np.array(dump_confs),
         }
         return out
