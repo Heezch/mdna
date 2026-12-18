@@ -42,8 +42,21 @@ def test_minimize_warns_only_when_nothing_moved():
     def minimize_ring(points):
         mdna.make(control_points=points, circular=True, n_bp=60).minimize(simple=True)
 
-    with pytest.warns(UserWarning, match="No Monte Carlo move was accepted.*end where they start"):
+    with pytest.warns(UserWarning, match="No Monte Carlo move was accepted.*close a gap"):
         minimize_ring(closed[:-1])
     with warnings.catch_warnings():
         warnings.filterwarnings("error", message="No Monte Carlo move")
         minimize_ring(closed)
+
+
+def test_open_circular_shape_is_noted_and_closes_without_excluded_volume(capsys):
+    t = np.linspace(0, 2 * np.pi, 9)
+    closed = np.c_[3 * np.cos(t), 3 * np.sin(t), 0 * t]
+    mdna.make(control_points=closed, circular=True, n_bp=60)
+    assert "nm apart" not in capsys.readouterr().out
+
+    dna = mdna.make(control_points=closed[:-1], circular=True, n_bp=200)
+    assert "nm apart" in capsys.readouterr().out
+    dna.minimize(simple=True, exvol_rad=0)  # full equilibration stops before a gap this large closes
+    origins = np.asarray(dna.get_frames())[:, -1, 0]
+    assert np.linalg.norm(origins[0] - origins[-1]) < 0.7  # was 9.8 nm

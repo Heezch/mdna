@@ -143,9 +143,7 @@ class Minimizer:
 
         # confs[0] is the starting structure
         if np.array_equal(self.out['confs'][0], self.out['last']):
-            hint = " Check that the control points of this circular structure end where they start." if self.circular else ""
-            if exvol_rad > 0:
-                hint += f" A smaller exvol_rad (now {exvol_rad} nm) may also help."
+            hint = f" Try a smaller exvol_rad (now {exvol_rad} nm), or 0 to close a gap in a circular structure." if exvol_rad > 0 else ""
             warnings.warn(f"No Monte Carlo move was accepted, so the structure was not relaxed.{hint}", UserWarning, stacklevel=3)
 
         # Update the reference frames

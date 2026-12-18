@@ -8,6 +8,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ### Added
 - `mdna.Nucleic`, `mdna.SplineFrames` and `mdna.BP_MAP` are public; `get_frames()` and `minimize()` document the frame layout and the Monte Carlo trace (`minimizer.out`).
+- `make(circular=True)` prints a note when the two ends of the structure are apart; `minimize(simple=True, exvol_rad=0)` can close the gap.
 - `minimize()` warns when no Monte Carlo move was accepted, for example on a circular structure whose control points do not close; it was returned unchanged without notice.
 
 ### Changed

@@ -80,6 +80,7 @@ def make(sequence: str = None, control_points: np.ndarray = None, circular : boo
         - `n_bp` must be positive when provided.
         - `control_points` must have shape `(n, 3)` with `n >= 4`.
         - `closed` is deprecated and treated as an alias of `circular`.
+        - With `circular=True` the control points do not have to end where they start: the topology is closed, and `minimize(simple=True, exvol_rad=0)` can close the gap. A note is printed when there is one.
 
     Example:
         Generate a DNA structure from a sequence
@@ -127,7 +128,12 @@ def make(sequence: str = None, control_points: np.ndarray = None, circular : boo
         # Resolve sequence/n_bp first (including random/default generation), then scale spline accordingly.
         sequence, n_bp = _check_input(sequence=sequence, n_bp=n_bp)
         spline = SplineFrames(control_points=control_points, n_bp=n_bp, closed=circular, dLk=dLk, bp_per_turn=bp_per_turn)
-         
+
+    if circular:
+        gap = np.linalg.norm(spline.frames[0][0] - spline.frames[-1][0])
+        if gap > 2 * spline.frame_spacing:
+            print(f"Note: the ends of this circular structure are {gap:.2f} nm apart. Its topology is closed, so minimize(simple=True, exvol_rad=0) can close the gap; with excluded volume it may stay open.")
+
     return Nucleic(sequence=sequence, n_bp=n_bp, frames=spline.frames, chainids=[0, 1], circular=circular)
 
 def connect(Nucleic0, Nucleic1, sequence: Union[str|List] = None, n_bp: int = None, leader: int = 0, frame: int = -1, margin: int = 1, minimize: bool = True, exvol_rad: float = 0.0, temperature: int = 300, control_points : np.ndarray = None, index : int = 0):  
