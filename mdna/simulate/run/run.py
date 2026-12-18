@@ -263,7 +263,7 @@ class Run:
             for c in range(cycles_per_eval):
                 if n_cycle%dump_every==0:
                     dump_confs.append(np.copy(self.chain.conf))
-                    dump_energies.append(self.bps.get_total_energy())
+                    dump_energies.append([n_cycle, self.bps.get_total_energy()])
                 self.run(1,dump_every=-1)
                 n_cycle+=1
             equi_energies.append(self.bps.get_total_energy())
@@ -302,7 +302,7 @@ class Run:
                 for c in range(cycles_per_eval):
                     if n_cycle%dump_every==0:
                         dump_confs.append(np.copy(self.chain.conf))
-                        dump_energies.append(self.bps.get_total_energy())
+                        dump_energies.append([n_cycle, self.bps.get_total_energy()])
                     self.run(1,dump_every=-1)
                     n_cycle+=1
                 if not E_equi:
@@ -314,7 +314,7 @@ class Run:
             if not E_equi:
                 E_new = np.mean(equi_energies)
                 print(f"E = %.2f kT"%(E_new))
-                if E_new*sign_dE < E_curr*sign_dE:
+                if E_new*sign_dE <= E_curr*sign_dE:  # <= so a frozen structure (sign 0) also stops
                     E_num_below +=1
                     if E_num_below >= num_below_max:
                         E_equi = True
@@ -327,7 +327,7 @@ class Run:
             if not wr_equi:
                 wr_new = np.mean(equi_writhe)
                 print(f"wr = %.2f"%(wr_new))
-                if wr_new*sign_dwr < wr_curr*sign_dwr:
+                if wr_new*sign_dwr <= wr_curr*sign_dwr:
                     wr_num_below +=1
                     if wr_num_below >= num_below_max:
                         wr_equi = True
@@ -339,12 +339,13 @@ class Run:
         # add last snapshot to output if applicable
         if n_cycle%dump_every==0:
             dump_confs.append(np.copy(self.chain.conf))
-            dump_energies.append(self.bps.get_total_energy())
+            dump_energies.append([n_cycle, self.bps.get_total_energy()])
         
         # generate output dictionary
         out = {
             "last" :  np.copy(self.chain.conf),
             "energy": equi_energies,
+            "energies": np.array(dump_energies),  # (cycle, energy) at each dumped snapshot
             "confs":  np.array(dump_confs),
         }
         return out
