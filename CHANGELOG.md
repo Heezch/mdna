@@ -10,7 +10,7 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 - `mdna.Nucleic`, `mdna.SplineFrames` and `mdna.BP_MAP` are public; `get_frames()` and `minimize()` document the frame layout and the Monte Carlo trace (`minimizer.out`).
 
 ### Changed
-- Rescaling a spline to `n_bp` scales about the control points' centroid instead of the origin, so the structure stays where its control points are. Shapes centred on the origin are unchanged.
+- Rescaling a spline to `n_bp` scales about the control points' centroid instead of the origin, so the structure stays where its control points are. The default straight DNA of `make()` starts at the origin rather than being centred on it, so its coordinates shift: 100 bp now runs from x = -16.3 to 17.3 nm instead of 0 to 33.7 nm. Shapes that repeat their first point, such as `Shapes.circle()`, shift slightly.
 
 ### Fixed
 - `mutate(complementary=True)` raised a KeyError for residues on the second strand, and pairs shifted after non-canonical or methylated bases; residues now pair by chain position, within the strands given by `chainids`.
