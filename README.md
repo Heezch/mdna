@@ -22,6 +22,16 @@ pip install .
 
 See our [documentation page](https://heezch.github.io/mdna/)
 
+## Community projects
+
+Projects by others that build on MDNA:
+
+- [knotty](https://github.com/adukhan99/knotty): generates DNA knots from standard knot notations, with control points or circular structures ready for MDNA.
+- [SketchDNA (SDNA)](https://github.com/sudhishgupta/SDNA): sketch 3D paths and turn them into all-atom and Martini coarse-grained DNA models.
+- [MDNA4scDNA](https://github.com/DiLiuLab/MDNA4scDNA): teaching GUI for building supercoiled DNA minicircles, which writes a commented, standalone Python script for every run.
+
+These projects are maintained by their own authors. Built something with MDNA? Open a pull request to add it here.
+
 ## Citation
 
 If you use MDNA in your research, please cite:
