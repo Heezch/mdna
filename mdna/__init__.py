@@ -17,6 +17,6 @@ from .analysis import TorsionAnalysis, GrooveAnalysis
 
 __all__ = ["load", "make", "connect", "compute_rigid_parameters", "compute_curvature", "compute_linking_number", "compute_groove_width", "sequence_to_pdb", "sequence_to_md", "Shapes", "ReferenceBase", "get_mutations", "TorsionAnalysis", "GrooveAnalysis", "Nucleic", "SplineFrames", "BP_MAP"]
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"
 
 

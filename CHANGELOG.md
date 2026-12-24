@@ -6,13 +6,15 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-24
+
 ### Added
 - `mdna.Nucleic`, `mdna.SplineFrames` and `mdna.BP_MAP` are public; `get_frames()` and `minimize()` document the frame layout and the Monte Carlo trace (`minimizer.out`).
 - `make(circular=True)` prints a note when the two ends of the structure are apart; `minimize(simple=True, exvol_rad=0)` can close the gap.
 - `minimize()` warns when no Monte Carlo move was accepted, for example on a circular structure whose control points do not close; it was returned unchanged without notice.
 
 ### Changed
-- Rescaling a spline to `n_bp` scales about the control points' centroid instead of the origin, so the structure stays where its control points are. The default straight DNA of `make()` starts at the origin rather than being centred on it, so its coordinates shift: 100 bp now runs from x = -16.3 to 17.3 nm instead of 0 to 33.7 nm. Shapes that repeat their first point, such as `Shapes.circle()`, shift slightly.
+- Rescaling a spline to `n_bp` scales about the control points' centroid instead of the origin, so the structure stays where its control points are. The default straight DNA of `make()` is now centred on the origin rather than starting at it, so its coordinates shift: 100 bp now runs from x = -16.3 to 17.3 nm instead of 0 to 33.7 nm. Shapes that repeat their first point, such as `Shapes.circle()`, shift slightly.
 
 ### Fixed
 - `mutate(complementary=True)` raised a KeyError for residues on the second strand, and pairs shifted after non-canonical or methylated bases; residues now pair by chain position, within the strands given by `chainids`.
