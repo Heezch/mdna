@@ -56,20 +56,20 @@ stabilize.
 dna.minimize(simple=True)
 ```
 
-A lighter-weight equilibration that performs a fixed set of MC sweeps without
-the adaptive convergence check.  Faster but may not fully relax highly strained
-configurations.
+A lighter-weight equilibration that runs MC sweeps until the energy stops
+drifting and fluctuates around a fixed value, instead of fitting an exponential
+decay.  Faster but may not fully relax highly strained configurations.
 
 ### Writhe Equilibration
 
 ```python
-dna.minimize(simple=True, equilibrate_writhe=True)
+dna.minimize(equilibrate_writhe=True)
 ```
 
 Special mode for **circular DNA** that additionally equilibrates the writhe
-($Wr$) while maintaining the target linking number ($Lk$).  This requires the
-simple equilibration path and uses the PyLk Cython extensions for efficient
-writhe computation.
+($Wr$) while maintaining the target linking number ($Lk$).  It always uses
+simple equilibration, so `simple=True` is implied, and uses the PyLk Cython
+extensions for efficient writhe computation.
 
 !!! note "Writhe equilibration requires compiled PyLk"
     See [Building PyLk Cython Extensions](../getting-started/installation.md#building-pylk-cython-extensions) for compilation instructions.
@@ -83,10 +83,31 @@ writhe computation.
 | `temperature` | `300` | Temperature in Kelvin for the Metropolis criterion |
 | `simple` | `False` | Use simple (fixed-sweep) equilibration |
 | `equilibrate_writhe` | `False` | Equilibrate writhe for circular DNA |
-| `endpoints_fixed` | `True` | Keep the first and last base pairs fixed |
+| `endpoints_fixed` | `False` | Keep the first and last base pairs fixed |
 | `fixed` | `[]` | List of base-pair indices to keep fixed during minimization |
-| `dump_every` | `20` | Save a snapshot every *n* MC sweeps |
+| `dump_every` | `5` | Save a snapshot every *n* MC sweeps |
 | `plot` | `False` | Plot the energy trace during equilibration |
+
+If no Monte Carlo move is accepted, the structure is returned unchanged and
+`minimize()` warns.  This usually means the excluded volume is too large for
+the shape, for example a circular structure whose ends do not meet.  Try a
+smaller `exvol_rad`, or `0`.
+
+## Energy Trace
+
+After minimization, `dna.minimizer.out` holds the MC trace:
+
+- `out["confs"]`: shape `(n_snapshots, n_bp, 4, 4)`, base-pair frames as
+  homogeneous matrices (position in `[:, :, :3, 3]`, nm).  The first snapshot
+  is the starting structure.
+- `out["energies"]`: the energy trace in $k_B T$.  Full equilibration gives one
+  row per 5 sweeps, whatever `dump_every` is: (sweep, energy, fitted decay).
+  Simple equilibration gives one row per snapshot: (sweep, energy).
+
+```python
+dna.minimize(simple=True)
+sweeps, energy = dna.minimizer.out["energies"].T
+```
 
 ## Accessing the MC Trajectory
 

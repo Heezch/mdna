@@ -6,8 +6,10 @@ MDNA supports a wide range of non-canonical and synthetic nucleobases beyond the
 
 ## Complementary Base Pairing Map
 
+The map is available as `mdna.BP_MAP`:
+
 ```python
-complementary_map = {
+BP_MAP = {
     'A': 'T',  'T': 'A',  'G': 'C',  'C': 'G',   # Canonical
     'U': 'A',                                        # RNA
     'E': 'T',  'D': 'G',                            # Fluorescent

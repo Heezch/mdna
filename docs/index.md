@@ -67,9 +67,33 @@ dna.save_pdb('minicircle.pdb')
 
 
 
+## Community projects
+
+Projects by others that build on MDNA:
+
+- [knotty](https://github.com/adukhan99/knotty): generates DNA knots from standard knot notations, with control points or circular structures ready for MDNA.
+- [SketchDNA (SDNA)](https://github.com/sudhishgupta/SDNA): sketch 3D paths and turn them into all-atom and Martini coarse-grained DNA models.
+- [MDNA4scDNA](https://github.com/DiLiuLab/MDNA4scDNA): teaching GUI for building supercoiled DNA minicircles, which writes a commented, standalone Python script for every run.
+
+These projects are maintained by their own authors. Built something with MDNA? Open a pull request on [GitHub](https://github.com/heezch/mdna) to add it here.
+
 ## Citation
 
-Link to the [publication](https://www.biorxiv.org/content/10.1101/2025.07.26.666940v1.abstract)
+If you use MDNA in your research, please cite:
+
+> Link to the [publication](https://doi.org/10.1093/nar/gkag549) at Nucleic Acids Research, Volume 54, Issue 10, 10 June 2026, gkag549.
+
+If you use the Monte Carlo simulation / minimization features, please also cite the underlying PMCpy work:
+
+> Enrico Skoruppa, Helmut Schiessel,
+> **Systematic coarse-graining of sequence-dependent structure and elasticity of double-stranded DNA**,
+> *Physical Review Research* **7**, 013044 (2025).
+> DOI: [10.1103/PhysRevResearch.7.013044](https://doi.org/10.1103/PhysRevResearch.7.013044)
+
+> Willem Vanderlinden, Enrico Skoruppa, Pauline J. Kolbeck, Enrico Carlon, Jan Lipfert,
+> **DNA fluctuations reveal the size and dynamics of topological domains**,
+> *PNAS Nexus* **1**(5), pgac268 (2022).
+> DOI: [10.1093/pnasnexus/pgac268](https://doi.org/10.1093/pnasnexus/pgac268)
 
 ## Acknowledgements
 

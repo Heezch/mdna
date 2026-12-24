@@ -23,6 +23,9 @@ These are available directly via `import mdna`:
 |-------|-------------|
 | [`Nucleic`](nucleic.md) | Central DNA structure object (sequence + frames + trajectory) |
 | [`Shapes`](shapes.md) | Factory for predefined DNA shape control points |
+| [`SplineFrames`](spline.md) | Spline interpolation and frame generation |
+
+`mdna.BP_MAP` is the complementary base-pairing map; see [Non-Canonical Bases](../guide/noncanonical.md).
 
 ## Geometry & Analysis
 
@@ -37,7 +40,6 @@ These are available directly via `import mdna`:
 
 | Class | Description |
 |-------|-------------|
-| [`SplineFrames`](spline.md) | Spline interpolation and frame generation |
 | [`SequenceGenerator`](generators.md#mdna.generators.SequenceGenerator) | DNA topology construction from sequence |
 | [`StructureGenerator`](generators.md#mdna.generators.StructureGenerator) | Atomic coordinate placement into frames |
 

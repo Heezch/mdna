@@ -666,12 +666,12 @@ class Nucleic:
 
     def minimize(self, frame: int = -1, exvol_rad : float = 2.0, temperature : int = 300,  simple : bool = False, equilibrate_writhe : bool = False, endpoints_fixed : bool = False, fixed : List[int] = [], dump_every : int = 5, plot : bool = False):
         """
-        Minimize the DNA structure. This method updates the  of the DNA structure.
+        Minimize the DNA structure. This method updates the frames and trajectory of the DNA structure.
 
         Args:
             frame (int): The trajectory frame to minimize. Defaults to -1.
             simple (bool): Whether to use simple equilibration. Defaults to False.
-            equilibrate_writhe (bool): Whether to equilibrate writhe. Defaults to False. Only works for simple equilibration.
+            equilibrate_writhe (bool): Whether to also equilibrate writhe (circular DNA). Defaults to False. Always uses simple equilibration.
             endpoints_fixed (bool): Whether the endpoints are fixed. Defaults to False.
             fixed (list): List of fixed base pairs. Defaults to an empty list.
             exvol_rad (float): Excluded volume radius. Defaults to 2.0.

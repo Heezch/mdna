@@ -118,6 +118,12 @@ print('Lk, Wr, Tw:', dna.get_linking_number())
     dna.minimize(equilibrate_writhe=True)
     ```
 
+!!! note "Circular shapes whose ends do not meet"
+    With `circular=True` the control points do not have to end where they start: the topology is closed anyway. `make()` prints a note when the ends are apart, and minimizing without excluded volume closes the gap:
+    ```python
+    dna.minimize(simple=True, exvol_rad=0)
+    ```
+
 ---
 
 ## Minimization
